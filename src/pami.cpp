@@ -1,7 +1,6 @@
 #include "pami.hpp"
 
-#define ENTRAXE 12 // mm
-
+#define ENTRAXE 111  // mm
 
 pami::pami(steppers *rStepper, steppers *lStepper){
     this->rStepper = rStepper;

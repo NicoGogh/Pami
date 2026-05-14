@@ -35,7 +35,7 @@ pico_sdk_init()
 
 # Add executable. Default name is the project name, version 0.1
 
-add_executable(Pami main.cpp src/steppers.cpp src/pami.cpp src/speed_profile.cpp src/controller.cpp)
+add_executable(Pami main.cpp src/steppers.cpp src/pami.cpp src/speed_profile.cpp src/controller.cpp src/servo.cpp)
 
 pico_set_program_name(Pami "Pami")
 pico_set_program_version(Pami "0.1")
@@ -54,6 +54,7 @@ target_link_libraries(Pami
 # Add the standard include files to the build
 target_include_directories(Pami PRIVATE
         ${CMAKE_CURRENT_LIST_DIR}/include
+        ${CMAKE_CURRENT_LIST_DIR}/src
 )
 
 pico_add_extra_outputs(Pami)

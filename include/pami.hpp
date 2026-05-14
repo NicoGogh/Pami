@@ -1,6 +1,8 @@
+#pragma once
+
 #include "steppers.hpp"
 #include "speed_profile.hpp"
-#pragma once
+
 
 class pami{
     float omega;
