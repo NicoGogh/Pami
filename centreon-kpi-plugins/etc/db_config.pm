@@ -1,0 +1,1 @@
+/usr/lib/centreon/plugins/optnccfg/centreon-kpi-plugins/etc/db_config.pm

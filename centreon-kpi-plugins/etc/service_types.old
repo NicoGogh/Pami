@@ -1,0 +1,5 @@
+Appels-HC4-kpi=A:A:centreon;D:D:centreon;I:I:centreon;T:T:centreon;
+Interfaces-Stats-xDSL=total_port:Total port:centreon;total_admin_up: AdminStatus Up:centreon;total_admin_down:AdminStatus Down:centreon;total_oper_up:OperStatus Up:centreon;global_oper_down:OperStatus Down:centreon;total_service_down:Services Down:centreon;
+test_metrique_calcul=traffic_in:Trafic entrant:centreon;traffic_out:Trafic sortant:centreon;limit:Limite:centreon;percent_in:capacite entrante:agg:(Trafic entrant/Limite)*100:%;percent_out:capacite sortante:agg:(Trafic sortant/Limite)*100:%;
+traffic-standard=traffic_in:Trafic entrant:centreon;traffic_out:Trafic sortant:centreon;speed:Max:centreon;
+traffic-standard-inverse=traffic_in:Trafic sortant:centreon;traffic_out:Trafic entrant:centreon;speed:Max:centreon;

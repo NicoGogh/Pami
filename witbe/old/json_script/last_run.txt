@@ -1,0 +1,739 @@
+Authentification...
+✅ OK.
+
+--- INSPECTION DU RUN UUID : c92dfc88-9abf-4eca-794e-17dd78869014 ---
+{
+   "errors" : {
+      "c647fa32-5d55-44e9-b0b5-bb1d8206dfdf" : -1,
+      "c2ea37eb-cee5-4bdc-afac-6a50e88e8f1a" : 0,
+      "0824433f-4252-49e0-a066-8cada344b62c" : -1,
+      "a84ba157-71e3-4c58-ae07-07700a4e4c31" : -1,
+      "e1e49e23-80c8-4e05-bc11-9e9a32a9ff5a" : -1,
+      "de134d14-cafa-485d-ab56-1551734cf745" : 0,
+      "47947751-e664-4ba5-afe4-0ebf358dc1bc" : 0,
+      "a1fbe938-f745-4846-85f4-740395b8474a" : 0,
+      "d01f7167-2242-4aea-8927-9cd872eb8643" : -1,
+      "49aa4f4d-56b2-42e6-b063-22594eda44c0" : 0,
+      "9a508d00-9970-4610-aefe-5e6fc78212e9" : 0,
+      "da6a5646-d155-43df-9ba0-b92efde3fa8a" : -1,
+      "a189b8aa-8620-4510-b073-1388c195b9d2" : -1
+   },
+   "context" : {
+      "aea5d72b-1777-4465-94e7-d46c45a6578e" : {
+         "region" : "Nouméa",
+         "platform" : "iOS",
+         "applicationCategory" : "DSI-DT",
+         "service" : "Mobilis-App",
+         "applicationName" : "Mobilis OPT-NC",
+         "userJourneyName" : "DT Client Mobilis",
+         "experience" : "4G",
+         "serviceProductionStatus" : "Production"
+      },
+      "8a57137f-7231-4838-afcc-3eef84b9db1a" : {
+         "platform" : "iOS",
+         "applicationCategory" : "DSI-DT",
+         "service" : "Mobilis-App",
+         "applicationName" : "Mobilis OPT-NC",
+         "stepName" : "01 - Vérifier lancement App",
+         "region" : "Nouméa",
+         "serviceProductionStatus" : "Production",
+         "userJourneyName" : "DT Client Mobilis",
+         "experience" : "4G"
+      },
+      "c159f2e1-09bd-4e5c-a3a9-b70c10a80a2e" : {
+         "stepName" : "02 - Remplir Numéro de téléphone",
+         "region" : "Nouméa",
+         "platform" : "iOS",
+         "applicationCategory" : "DSI-DT",
+         "service" : "Mobilis-App",
+         "applicationName" : "Mobilis OPT-NC",
+         "userJourneyName" : "DT Client Mobilis",
+         "experience" : "4G",
+         "serviceProductionStatus" : "Production"
+      },
+      "1e55420f-5291-4e0f-af91-aac6b7d3d7c3" : {
+         "experience" : "4G",
+         "userJourneyName" : "DT Client Mobilis",
+         "serviceProductionStatus" : "Production",
+         "region" : "Nouméa",
+         "applicationName" : "Mobilis OPT-NC",
+         "service" : "Mobilis-App",
+         "platform" : "iOS",
+         "applicationCategory" : "DSI-DT"
+      },
+      "e8ff728f-8441-4fb2-85ba-39a22168d897" : {
+         "applicationName" : "Mobilis OPT-NC",
+         "service" : "Mobilis-App",
+         "platform" : "iOS",
+         "applicationCategory" : "DSI-DT",
+         "region" : "Nouméa",
+         "serviceProductionStatus" : "Production",
+         "experience" : "4G",
+         "userJourneyName" : "DT Client Mobilis"
+      }
+   },
+   "metadata" : {
+      "duration" : 34528,
+      "robot_type" : "WitboxPlus",
+      "city_name" : "Nouméa",
+      "availability_rate" : 0,
+      "databin_reason" : "scenario_exit_pad",
+      "robot_uuids" : [],
+      "measure_start_ts" : 1776032100615,
+      "databin_level_target" : "medium",
+      "run_status" : 0,
+      "model_names" : [
+         "iOS"
+      ],
+      "geohash" : "rsn37dmpq07x",
+      "model_name" : "iOS",
+      "project_uuid" : "a2290174-b3e0-43e7-9760-7b71e7e5f695",
+      "measure_stop_ts" : 1776032135143,
+      "run_label" : "Failure",
+      "robot_uuid" : "9cab4b5b-bd37-4b1e-be83-80740d54a8e0",
+      "device_names" : [
+         "iOS - X107"
+      ],
+      "project_name" : "Mobilis NC",
+      "campaign_name" : "",
+      "device_name" : "iOS - X107",
+      "measure_run_id" : "c92dfc88-9abf-4eca-794e-17dd78869014",
+      "type" : "scenario",
+      "robot_id" : "9cab4b5b-bd37-4b1e-be83-80740d54a8e0",
+      "resourceVersionMessage" : "Modification du patch \" Cliqur sur suggestions \" : @label:\"suggestion\" with patch from analyzer",
+      "campaign_run_id" : "",
+      "model_uuids" : [
+         "aacbf177-d04c-4d6c-a22b-55aae2cfae55"
+      ],
+      "robot_names" : [],
+      "resourceVersionTag" : "2.0.1",
+      "resourceVersionType" : "production",
+      "databin_level_current" : "medium",
+      "robot_name" : "OPT-WitboxPlus-x107",
+      "maestro_uuid" : "1a4ad1bc-0aaf-4ca5-8e1c-9e064b6da0af",
+      "city_id" : 1969356,
+      "task_uuid" : "c6400cf3-066d-4fe2-98b5-2b951e352eeb",
+      "task_instance_uuid" : "2e0707f1-1f49-4c9f-bd50-6ad26f9ef727",
+      "model_uuid" : "aacbf177-d04c-4d6c-a22b-55aae2cfae55",
+      "project_id" : "a2290174-b3e0-43e7-9760-7b71e7e5f695",
+      "task_name" : "Witbe_Mobile_MyMobilis-Acceuil_App_Login_Logout",
+      "device_uuids" : [
+         "59da3806-6725-49f4-b754-f51a6b6cff5e"
+      ],
+      "scenarioType" : "businessApp"
+   },
+   "data" : {
+      "performance" : {
+         "a0996bb0-0d5b-43bc-82b4-2937c0ade930" : 10006,
+         "0f2b22d5-bd4c-41cd-857a-68b0b1daaad8" : 10006,
+         "75d4ec7d-db4e-4fd7-a57f-a966a6985788" : 5086,
+         "84deff76-5119-4744-bd53-8e204bffc2e7" : 5089,
+         "4f8fafcf-90dd-48af-98ab-5fa0311b4ee6" : 2451,
+         "476d08a8-3046-405c-8e41-03919afeffbf" : 10082,
+         "b54e8f03-a2a2-466a-960e-f1889402be38" : 1001,
+         "6f6597c1-d868-4e17-9d94-379c1a8e5acb" : 21089,
+         "8d7d0c4b-25e9-4409-a166-56e8abf8c9b2" : 5086,
+         "e279f3e8-3e68-4eee-b2f4-d7865395935a" : 31264,
+         "6556caa9-ffea-48a3-ab61-5bd60df4c885" : 0,
+         "34c1ecf5-2412-4f3a-8bbb-93be2380752d" : 10082,
+         "fa247b31-e86f-4951-8170-b3d1e6b866b5" : 5089,
+         "b9fe85cf-aecf-4a7e-8f66-595ff7a37695" : 20088,
+         "9a47a29c-3caf-46d3-b30d-ad6a342f20e4" : 2451,
+         "5008aa4a-03c7-4adb-8520-a4e28d8ec381" : 1001,
+         "262a016c-29c7-4d5a-80c5-8ad577e7436f" : 20088,
+         "fd00addd-6ef9-4745-96bd-d6a199ffa49e" : 33715,
+         "55e1b272-d41a-466e-a143-f3d696e40e12" : 2451,
+         "24012fbb-acc9-45d0-8e69-7103982eedfd" : 5086,
+         "76f030ff-e773-405a-b4d4-02b9fe7345a4" : 5086,
+         "31ae36d2-9c16-4018-b426-6fe6bf939a93" : 21089,
+         "7580a2e5-5c9e-4626-930e-b3fb80c75c8d" : 33715,
+         "46f3a55f-a4a0-495b-9cf5-050a467abf3e" : 31264,
+         "f3a35356-91cb-4ed1-bf8e-6e071c29a37f" : 0,
+         "844ada37-37a1-44e7-87d7-b03052dbf69f" : 2451
+      }
+   },
+   "scenario" : {
+      "path" : [
+         {
+            "kpis" : {},
+            "stop_ts" : 1776032135138,
+            "type" : "container",
+            "context" : "1e55420f-5291-4e0f-af91-aac6b7d3d7c3",
+            "out" : "out_nok",
+            "output_parameters" : {
+               "pad" : "out_nok",
+               "returncode" : -1,
+               "status" : "NOK",
+               "contexts" : {
+                  "_delete" : []
+               },
+               "real_duration" : 33952,
+               "duration" : 33715,
+               "kpis" : {}
+            },
+            "input_parameters" : {
+               "uuid" : "39672fae-d163-44a2-9ed4-17998a2c17aa"
+            },
+            "name" : "",
+            "start_ts" : 1776032100823,
+            "uuid" : "0824433f-4252-49e0-a066-8cada344b62c",
+            "data" : {
+               "traces" : [
+                  "95e026a6-b5b6-45ac-9777-81bd8a64d8fa",
+                  "2dc00aec-759f-4d6e-a72b-f8dc201afbff"
+               ],
+               "performance" : "fd00addd-6ef9-4745-96bd-d6a199ffa49e"
+            },
+            "id" : "0",
+            "path" : [
+               {
+                  "kpis" : {},
+                  "stop_ts" : 1776032101173,
+                  "type" : "action",
+                  "context" : "aea5d72b-1777-4465-94e7-d46c45a6578e",
+                  "out" : "",
+                  "output_parameters" : {
+                     "kpis" : {},
+                     "duration" : 0,
+                     "real_duration" : 0,
+                     "contexts" : {
+                        "region" : "Nouméa",
+                        "applicationName" : "Mobilis OPT-NC",
+                        "platform" : "iOS",
+                        "applicationCategory" : "DSI-DT",
+                        "service" : "Mobilis-App",
+                        "experience" : "4G",
+                        "userJourneyName" : "DT Client Mobilis",
+                        "serviceProductionStatus" : "Production"
+                     },
+                     "status" : "OK",
+                     "pad" : "out_ok",
+                     "returncode" : 0
+                  },
+                  "input_parameters" : {
+                     "scenarioType" : "businessApp",
+                     "uuid" : "39672fae-d163-44a2-9ed4-17998a2c17aa"
+                  },
+                  "name" : "setGlobalUsecaseContexts",
+                  "start_ts" : 1776032101168,
+                  "uuid" : "47947751-e664-4ba5-afe4-0ebf358dc1bc",
+                  "data" : {
+                     "performance" : "f3a35356-91cb-4ed1-bf8e-6e071c29a37f",
+                     "traces" : []
+                  },
+                  "id" : "b0ec9fd5-c2b8-425a-93a3-1602fe232777"
+               },
+               {
+                  "output_parameters" : {
+                     "status" : "OK",
+                     "pad" : "out_ok",
+                     "returncode" : 0,
+                     "duration" : 2451,
+                     "kpis" : {
+                        "appLaunchTime" : 2451,
+                        "sanityCheck" : true
+                     },
+                     "real_duration" : 2494,
+                     "contexts" : {
+                        "_delete" : []
+                     }
+                  },
+                  "stop_ts" : 1776032103672,
+                  "kpis" : {
+                     "appLaunchTime" : 2451,
+                     "sanityCheck" : true
+                  },
+                  "out" : "out_ok",
+                  "context" : "aea5d72b-1777-4465-94e7-d46c45a6578e",
+                  "type" : "container_with_timeout",
+                  "data" : {
+                     "traces" : [],
+                     "performance" : "4f8fafcf-90dd-48af-98ab-5fa0311b4ee6"
+                  },
+                  "path" : [
+                     {
+                        "id" : "b9f7d337-db27-4fcf-9352-eaabfee4c887",
+                        "data" : {
+                           "performance" : "844ada37-37a1-44e7-87d7-b03052dbf69f",
+                           "traces" : [
+                              "2ad73e0f-95bf-4aa2-9de7-99a94827527c"
+                           ]
+                        },
+                        "uuid" : "c2ea37eb-cee5-4bdc-afac-6a50e88e8f1a",
+                        "start_ts" : 1776032101179,
+                        "name" : "launchApp",
+                        "input_parameters" : {
+                           "uuid" : "39672fae-d163-44a2-9ed4-17998a2c17aa",
+                           "grantAllPermissions" : 1,
+                           "option" : "Regular",
+                           "forceRestart" : 1,
+                           "appName" : "nc.opt.mymobilis",
+                           "password" : "",
+                           "timeout" : 120000,
+                           "killAppAtTheEnd" : 1,
+                           "videoSourceNameAnalysis" : "current",
+                           "killOtherAppInstances" : 1,
+                           "username" : "",
+                           "windowPlacement" : "normal",
+                           "arguments" : "",
+                           "minimizeAllOtherWindows" : 1,
+                           "videoSourceNameTrace" : "current",
+                           "clearCache" : 0
+                        },
+                        "output_parameters" : {
+                           "status" : "OK",
+                           "returncode" : 0,
+                           "pad" : "out_ok",
+                           "kpis" : {},
+                           "duration" : 2451,
+                           "real_duration" : 2451,
+                           "contexts" : {}
+                        },
+                        "context" : "aea5d72b-1777-4465-94e7-d46c45a6578e",
+                        "out" : "",
+                        "type" : "action",
+                        "stop_ts" : 1776032103669,
+                        "kpis" : {}
+                     }
+                  ],
+                  "id" : "22123f2c-e261-4be5-b8e8-bb9761d80541",
+                  "input_parameters" : {
+                     "generateHARTrace" : 0,
+                     "reportVideoComplexityKpis" : 0,
+                     "timeout" : 60000,
+                     "label" : "Sanity Check",
+                     "additionalVideoTrace" : 0,
+                     "addTimeout" : 1,
+                     "uuid" : "39672fae-d163-44a2-9ed4-17998a2c17aa"
+                  },
+                  "uuid" : "9a508d00-9970-4610-aefe-5e6fc78212e9",
+                  "start_ts" : 1776032101175,
+                  "name" : ""
+               },
+               {
+                  "id" : "a4392803-f964-4806-9ae1-989bdf2217c9",
+                  "path" : [
+                     {
+                        "stop_ts" : 1776032124849,
+                        "kpis" : {
+                           "stepPerformance" : 21089,
+                           "stepAvailability" : true
+                        },
+                        "out" : "out_ok",
+                        "context" : "8a57137f-7231-4838-afcc-3eef84b9db1a",
+                        "type" : "container_with_timeout",
+                        "output_parameters" : {
+                           "status" : "OK",
+                           "returncode" : 0,
+                           "pad" : "out_ok",
+                           "contexts" : {
+                              "_delete" : [
+                                 "stepName"
+                              ],
+                              "stepName" : "01 - Vérifier lancement App"
+                           },
+                           "duration" : 21089,
+                           "kpis" : {
+                              "stepPerformance" : 21089,
+                              "stepAvailability" : true
+                           },
+                           "real_duration" : 21166
+                        },
+                        "input_parameters" : {
+                           "additionalVideoTrace" : 0,
+                           "uuid" : "39672fae-d163-44a2-9ed4-17998a2c17aa",
+                           "addTimeout" : 1,
+                           "reportVideoComplexityKpis" : 0,
+                           "generateHARTrace" : 0,
+                           "timeout" : 60000,
+                           "label" : "01 - Vérifier lancement App"
+                        },
+                        "uuid" : "a1fbe938-f745-4846-85f4-740395b8474a",
+                        "name" : "",
+                        "start_ts" : 1776032103679,
+                        "data" : {
+                           "traces" : [],
+                           "performance" : "31ae36d2-9c16-4018-b426-6fe6bf939a93"
+                        },
+                        "path" : [
+                           {
+                              "id" : "12d6bf6d-bdf1-4d83-bc3d-82ec3bd9b507",
+                              "path" : [
+                                 {
+                                    "uuid" : "a84ba157-71e3-4c58-ae07-07700a4e4c31",
+                                    "name" : "waitForDomElementToAppear",
+                                    "start_ts" : 1776032103689,
+                                    "input_parameters" : {
+                                       "videoSourceNameTrace" : "current",
+                                       "uuid" : "39672fae-d163-44a2-9ed4-17998a2c17aa",
+                                       "waitTimeout" : 10000,
+                                       "userDelay" : 0,
+                                       "videoSourceNameAnalysis" : "current",
+                                       "domElement" : {
+                                          "label" : "Champ téléphone",
+                                          "selector" : "XPath",
+                                          "value" : "//XCUIElementTypeTextField[@name='call']"
+                                       }
+                                    },
+                                    "id" : "36c1754a-7b3b-49df-a0c4-05e025439e5f",
+                                    "data" : {
+                                       "performance" : "476d08a8-3046-405c-8e41-03919afeffbf",
+                                       "traces" : [
+                                          "b4dde515-db17-4eef-bb97-209ba91b5e5c"
+                                       ]
+                                    },
+                                    "context" : "8a57137f-7231-4838-afcc-3eef84b9db1a",
+                                    "out" : "",
+                                    "type" : "action",
+                                    "stop_ts" : 1776032113806,
+                                    "kpis" : {},
+                                    "output_parameters" : {
+                                       "returncode" : -1,
+                                       "pad" : "out_nok",
+                                       "status" : "NOK",
+                                       "contexts" : {},
+                                       "real_duration" : 10082,
+                                       "duration" : 10082,
+                                       "kpis" : {}
+                                    }
+                                 },
+                                 {
+                                    "kpis" : {},
+                                    "stop_ts" : 1776032123834,
+                                    "type" : "action",
+                                    "out" : "",
+                                    "context" : "8a57137f-7231-4838-afcc-3eef84b9db1a",
+                                    "output_parameters" : {
+                                       "pad" : "out_nok",
+                                       "returncode" : -1,
+                                       "status" : "NOK",
+                                       "contexts" : {},
+                                       "real_duration" : 10006,
+                                       "duration" : 10006,
+                                       "kpis" : {}
+                                    },
+                                    "input_parameters" : {
+                                       "videoSourceNameAnalysis" : "current",
+                                       "domElement" : {
+                                          "selector" : "XPath",
+                                          "label" : "paramètres donc déjà logué",
+                                          "value" : "//XCUIElementTypeImage[@name='cog']"
+                                       },
+                                       "userDelay" : 0,
+                                       "waitTimeout" : 10000,
+                                       "videoSourceNameTrace" : "current",
+                                       "uuid" : "39672fae-d163-44a2-9ed4-17998a2c17aa"
+                                    },
+                                    "name" : "waitForDomElementToAppear",
+                                    "start_ts" : 1776032113810,
+                                    "uuid" : "a189b8aa-8620-4510-b073-1388c195b9d2",
+                                    "data" : {
+                                       "traces" : [
+                                          "6047809f-392d-4f4e-b55e-3be0f88481c0"
+                                       ],
+                                       "performance" : "a0996bb0-0d5b-43bc-82b4-2937c0ade930"
+                                    },
+                                    "id" : "76529f60-299c-43f3-bdc8-b1cf801d39c3"
+                                 }
+                              ],
+                              "data" : {
+                                 "performance" : "b9fe85cf-aecf-4a7e-8f66-595ff7a37695",
+                                 "traces" : []
+                              },
+                              "name" : "",
+                              "start_ts" : 1776032103683,
+                              "uuid" : "49aa4f4d-56b2-42e6-b063-22594eda44c0",
+                              "input_parameters" : {
+                                 "leftHandOperand_string" : "",
+                                 "rightHandOperand_array" : [],
+                                 "rightHandOperand_int" : 0,
+                                 "leftHandOperand_bool" : 0,
+                                 "leftHandOperand_array" : [],
+                                 "operator_bool" : "==",
+                                 "type" : "repeat",
+                                 "rightHandOperand_string" : "",
+                                 "duration" : 10000,
+                                 "list" : [],
+                                 "label" : "Vérifier App launched",
+                                 "operandType" : "bool",
+                                 "leftHandOperand_int" : 0,
+                                 "rightHandOperand_bool" : 0,
+                                 "operator_array" : "==",
+                                 "uuid" : "39672fae-d163-44a2-9ed4-17998a2c17aa",
+                                 "iterator" : "",
+                                 "rightOperandType" : "array",
+                                 "maxTries" : 10,
+                                 "operator_int" : "==",
+                                 "operator_string" : "=="
+                              },
+                              "output_parameters" : {
+                                 "contexts" : {
+                                    "_delete" : []
+                                 },
+                                 "real_duration" : 20152,
+                                 "duration" : 20088,
+                                 "kpis" : {},
+                                 "returncode" : 0,
+                                 "pad" : "break",
+                                 "status" : "OK"
+                              },
+                              "type" : "iteration_loop",
+                              "context" : "8a57137f-7231-4838-afcc-3eef84b9db1a",
+                              "out" : "break",
+                              "kpis" : {},
+                              "stop_ts" : 1776032123836
+                           },
+                           {
+                              "input_parameters" : {
+                                 "pauseDuration" : 1000,
+                                 "automationChangeAfterBlock" : "nothing",
+                                 "automationChangeBeforeBlock" : "nothing",
+                                 "videoSourceNameAnalysis" : "current",
+                                 "videoSourceNameTrace" : "current",
+                                 "uuid" : "39672fae-d163-44a2-9ed4-17998a2c17aa"
+                              },
+                              "start_ts" : 1776032123839,
+                              "name" : "wbPause",
+                              "uuid" : "de134d14-cafa-485d-ab56-1551734cf745",
+                              "data" : {
+                                 "performance" : "b54e8f03-a2a2-466a-960e-f1889402be38",
+                                 "traces" : []
+                              },
+                              "id" : "92ff357f-8b39-402f-afdc-196a5e12c817",
+                              "kpis" : {},
+                              "stop_ts" : 1776032124845,
+                              "type" : "action",
+                              "context" : "8a57137f-7231-4838-afcc-3eef84b9db1a",
+                              "out" : "",
+                              "output_parameters" : {
+                                 "status" : "OK",
+                                 "returncode" : 0,
+                                 "pad" : "out_ok",
+                                 "kpis" : {},
+                                 "duration" : 1001,
+                                 "real_duration" : 1001,
+                                 "contexts" : {}
+                              }
+                           }
+                        ],
+                        "id" : "ff7da872-45eb-4e97-a0ee-6ef478fc4f81"
+                     },
+                     {
+                        "input_parameters" : {
+                           "videoSourceNameTrace" : "current",
+                           "uuid" : "39672fae-d163-44a2-9ed4-17998a2c17aa",
+                           "waitTimeout" : 5000,
+                           "domElement" : {
+                              "value" : "//XCUIElementTypeTextField[@name='Code SMS']",
+                              "selector" : "XPath",
+                              "label" : "Code SMS"
+                           },
+                           "videoSourceNameAnalysis" : "current",
+                           "userDelay" : 0
+                        },
+                        "name" : "waitForDomElementToAppear",
+                        "start_ts" : 1776032124853,
+                        "uuid" : "e1e49e23-80c8-4e05-bc11-9e9a32a9ff5a",
+                        "data" : {
+                           "performance" : "fa247b31-e86f-4951-8170-b3d1e6b866b5",
+                           "traces" : [
+                              "d4fb546d-cba7-4a8d-9853-521d71e08510"
+                           ]
+                        },
+                        "id" : "1910af53-9997-4ee5-b355-a479fcfa879f",
+                        "kpis" : {},
+                        "stop_ts" : 1776032129978,
+                        "type" : "action",
+                        "out" : "",
+                        "context" : "e8ff728f-8441-4fb2-85ba-39a22168d897",
+                        "output_parameters" : {
+                           "status" : "NOK",
+                           "returncode" : -1,
+                           "pad" : "out_nok",
+                           "duration" : 5089,
+                           "kpis" : {},
+                           "real_duration" : 5089,
+                           "contexts" : {}
+                        }
+                     },
+                     {
+                        "output_parameters" : {
+                           "contexts" : {
+                              "stepName" : "02 - Remplir Numéro de téléphone",
+                              "_delete" : [
+                                 "stepName"
+                              ]
+                           },
+                           "duration" : 5086,
+                           "kpis" : {
+                              "stepAvailability" : false
+                           },
+                           "real_duration" : 5128,
+                           "status" : "NOK",
+                           "pad" : "out_nok",
+                           "returncode" : -1
+                        },
+                        "stop_ts" : 1776032135112,
+                        "kpis" : {
+                           "stepAvailability" : false
+                        },
+                        "out" : "out_nok",
+                        "context" : "c159f2e1-09bd-4e5c-a3a9-b70c10a80a2e",
+                        "type" : "container_with_timeout",
+                        "data" : {
+                           "performance" : "76f030ff-e773-405a-b4d4-02b9fe7345a4",
+                           "traces" : []
+                        },
+                        "path" : [
+                           {
+                              "context" : "c159f2e1-09bd-4e5c-a3a9-b70c10a80a2e",
+                              "out" : "",
+                              "type" : "action",
+                              "stop_ts" : 1776032135108,
+                              "kpis" : {},
+                              "output_parameters" : {
+                                 "real_duration" : 5086,
+                                 "kpis" : {},
+                                 "duration" : 5086,
+                                 "contexts" : {},
+                                 "returncode" : -1,
+                                 "pad" : "out_nok",
+                                 "status" : "NOK"
+                              },
+                              "uuid" : "da6a5646-d155-43df-9ba0-b92efde3fa8a",
+                              "start_ts" : 1776032129986,
+                              "name" : "clickOnDomElement",
+                              "input_parameters" : {
+                                 "videoSourceNameTrace" : "current",
+                                 "mobileClickMode" : "default",
+                                 "clickOnCenter" : 1,
+                                 "yMove" : 0,
+                                 "automationChangeBeforeBlock" : "nothing",
+                                 "clickDuration" : 100,
+                                 "mobileClickType" : "tap",
+                                 "videoSourceNameAnalysis" : "current",
+                                 "orientation" : "auto",
+                                 "uuid" : "39672fae-d163-44a2-9ed4-17998a2c17aa",
+                                 "button" : "left",
+                                 "xMove" : 0,
+                                 "userDelay" : 0,
+                                 "domElement" : {
+                                    "value" : "//XCUIElementTypeTextField[@name='call']",
+                                    "label" : "Champ téléphone",
+                                    "selector" : "XPath"
+                                 },
+                                 "automationChangeAfterBlock" : "nothing",
+                                 "waitTimeout" : 5000,
+                                 "clickButton" : "leftClick"
+                              },
+                              "id" : "fb82c712-73cc-47b0-ab09-4ebda39b82bb",
+                              "data" : {
+                                 "performance" : "75d4ec7d-db4e-4fd7-a57f-a966a6985788",
+                                 "traces" : [
+                                    "9ed9b2b9-cc78-4285-84e4-0e877f84eaef"
+                                 ]
+                              }
+                           }
+                        ],
+                        "id" : "378eab69-e593-46da-af60-633415eb9a94",
+                        "input_parameters" : {
+                           "reportVideoComplexityKpis" : 0,
+                           "generateHARTrace" : 0,
+                           "timeout" : 60000,
+                           "label" : "02 - Remplir Numéro de téléphone",
+                           "additionalVideoTrace" : 0,
+                           "uuid" : "39672fae-d163-44a2-9ed4-17998a2c17aa",
+                           "addTimeout" : 1
+                        },
+                        "uuid" : "c647fa32-5d55-44e9-b0b5-bb1d8206dfdf",
+                        "start_ts" : 1776032129982,
+                        "name" : ""
+                     }
+                  ],
+                  "data" : {
+                     "performance" : "e279f3e8-3e68-4eee-b2f4-d7865395935a",
+                     "traces" : []
+                  },
+                  "start_ts" : 1776032103675,
+                  "name" : "",
+                  "uuid" : "d01f7167-2242-4aea-8927-9cd872eb8643",
+                  "input_parameters" : {
+                     "reportVideoComplexityKpis" : 0,
+                     "generateHARTrace" : 0,
+                     "label" : "Consultation acceuil App",
+                     "timeout" : 300000,
+                     "additionalVideoTrace" : 0,
+                     "uuid" : "39672fae-d163-44a2-9ed4-17998a2c17aa",
+                     "addTimeout" : 1
+                  },
+                  "output_parameters" : {
+                     "real_duration" : 31437,
+                     "duration" : 31264,
+                     "kpis" : {
+                        "serviceAvailability" : false
+                     },
+                     "contexts" : {
+                        "_delete" : []
+                     },
+                     "pad" : "out_nok",
+                     "returncode" : -1,
+                     "status" : "NOK"
+                  },
+                  "type" : "container_with_timeout",
+                  "context" : "1e55420f-5291-4e0f-af91-aac6b7d3d7c3",
+                  "out" : "out_nok",
+                  "kpis" : {
+                     "serviceAvailability" : false
+                  },
+                  "stop_ts" : 1776032135116
+               }
+            ]
+         }
+      ]
+   },
+   "traces" : {
+      "b4dde515-db17-4eef-bb97-209ba91b5e5c" : {
+         "uuid" : "b4dde515-db17-4eef-bb97-209ba91b5e5c",
+         "extension" : ".jpeg",
+         "type" : "screenshot",
+         "filename" : "b4dde515-db17-4eef-bb97-209ba91b5e5c"
+      },
+      "2ad73e0f-95bf-4aa2-9de7-99a94827527c" : {
+         "extension" : ".jpeg",
+         "type" : "screenshot",
+         "uuid" : "2ad73e0f-95bf-4aa2-9de7-99a94827527c",
+         "filename" : "2ad73e0f-95bf-4aa2-9de7-99a94827527c"
+      },
+      "d4fb546d-cba7-4a8d-9853-521d71e08510" : {
+         "uuid" : "d4fb546d-cba7-4a8d-9853-521d71e08510",
+         "type" : "screenshot",
+         "extension" : ".jpeg",
+         "filename" : "d4fb546d-cba7-4a8d-9853-521d71e08510"
+      },
+      "9ed9b2b9-cc78-4285-84e4-0e877f84eaef" : {
+         "filename" : "9ed9b2b9-cc78-4285-84e4-0e877f84eaef",
+         "extension" : ".jpeg",
+         "type" : "screenshot",
+         "uuid" : "9ed9b2b9-cc78-4285-84e4-0e877f84eaef"
+      },
+      "6047809f-392d-4f4e-b55e-3be0f88481c0" : {
+         "type" : "screenshot",
+         "extension" : ".jpeg",
+         "uuid" : "6047809f-392d-4f4e-b55e-3be0f88481c0",
+         "filename" : "6047809f-392d-4f4e-b55e-3be0f88481c0"
+      },
+      "95e026a6-b5b6-45ac-9777-81bd8a64d8fa" : {
+         "type" : "video",
+         "extension" : ".m3u8",
+         "uuid" : "95e026a6-b5b6-45ac-9777-81bd8a64d8fa",
+         "filename" : "c92dfc88-9abf-4eca-794e-17dd78869014"
+      },
+      "2dc00aec-759f-4d6e-a72b-f8dc201afbff" : {
+         "filename" : "c92dfc88-9abf-4eca-794e-17dd78869014",
+         "extension" : ".swtt",
+         "type" : "scenario events",
+         "uuid" : "2dc00aec-759f-4d6e-a72b-f8dc201afbff"
+      }
+   }
+}
+
