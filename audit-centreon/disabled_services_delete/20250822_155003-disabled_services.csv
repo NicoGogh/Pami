@@ -1,0 +1,4 @@
+host_name,host_id,service_description,service_id,service_activate,last_check,days_since_last_check
+PROVITEL-QUL,19337,Check-HTTP-provitel-qul.intranet.opt,255394,0,2024-03-28 11:36:49,512
+PROVITEL-QUL,19337,PROVITEL-Groups,255395,0,2024-03-28 11:37:58,512
+PROVITEL-QUL,19337,PROVITEL-Status,255396,0,2024-03-28 11:35:28,512

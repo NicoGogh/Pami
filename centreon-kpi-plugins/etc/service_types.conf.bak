@@ -1,0 +1,3 @@
+Interfaces-Stats-xDSL=total_port:Total port;total_admin_up:AdminStatus Up;total_admin_down:AdminStatus Down;total_oper_up:OperStatus Up;global_oper_down:OperStatus Down;total_service_down:Services Down;
+traffic-standard=traffic_in:Trafic entrant;traffic_out:Trafic sortant;
+traffic-standard-inverse=traffic_in:Trafic sortant;traffic_out:Trafic entrant;

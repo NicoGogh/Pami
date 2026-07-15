@@ -1,0 +1,1 @@
+../../../optnccfg/centreon-sdh-hc4/etc/config.pm

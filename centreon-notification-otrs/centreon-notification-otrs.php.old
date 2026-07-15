@@ -1,0 +1,120 @@
+#!/usr/bin/php
+<?php
+
+function checkOptions($opts) {
+    if (!count($opts) || isset($opts["help"])) {
+        printHelp();
+    }
+    if (!validOption($opts, "contactemail") || !validOption($opts, "contactname") || !validOption($opts, "hostname")
+        || !validOption($opts, "hostaddress") || !validOption($opts, "centengine-cmd")
+        || !validOption($opts, "otrsnotif") || !validOption($opts, "state")) {
+        print "Options --contactemail, --contactname, --hostname, --hostaddress,".
+            "--state, --centengine-cmd, --otrsnotif are required.\n";
+        printHelp();
+    }
+    if (validOption($opts, "servicedesc") && !validOption($opts, "serviceoutput")) {
+        print "Option --serviceoutput is required for service notification.\n";
+        printHelp();
+    }
+    if (!is_writable($opts["centengine-cmd"])) {
+        print "Centengine command file (--centengine-cmd) is not writable.\n";
+        printHelp();
+    }
+    return $opts;
+}
+
+function validOption($opts, $key) {
+    return isset($opts[$key]) && $opts[$key] != "";
+}
+
+function printHelp() {
+    print "Command usage help :\n";
+    print "--contactemail    (required) notifying contact email address (\$CONTACTEMAIL\$)\n";
+    print "--contactname     (required) notifying contact name (\$CONTACTNAME\$)\n";
+    print "--hostname        (required) host name (\$HOSTNAME\$)\n";
+    print "--hostaddress     (required) host address (\$HOSTADDRESS\$)\n";
+    print "--state           (required) host or service state depending on notification type (\$HOSTSTATE\$ OR \$SERVICESTATE\$)\n";
+    print "--centengine-cmd  (required) centengine command file path (ex: /var/lib/centengine/rw/centengine.cmd)\n";
+    print "--otrsnotif       (required) OTRS support group (\$_HOSTOTRSNOTIF\$)\n";
+    print "--servicedesc     (required for service notification) service description (\$SERVICEDESC\$)\n";
+    print "--serviceoutput   (required for service notification) service information (\$SERVICEOUTPUT\$)\n";
+    exit(3);
+}
+
+function writeLog($opts, $message) {
+    print "[".date('Y-m-d H:i:s')."] [contact:".$opts['contactemail']."]".
+    " [host:".$opts['hostname']."]".
+    (isset($opts['servicedesc']) ? " [service:".$opts['servicedesc']."]" : '').
+    " [state:".$opts['state']."]".
+    " [otrsnotif:".$opts['otrsnotif']."]".
+    " ".$message."\n";
+    exit(2);
+}
+
+$longOpts = array(
+    "help",
+    "contactemail:",
+    "contactname:",
+    "hostname:",
+    "hostaddress:",
+    "servicedesc:",
+    "state:",
+    "serviceoutput:",
+    "centengine-cmd:",
+    "otrsnotif:"
+);
+$options = checkOptions(getopt('', $longOpts));
+
+// Manually build JSON for URL with `$` after hostname
+$hostname = urlencode($options['hostname']) . '$'; // Append `$` to the encoded hostname
+$filter = '{"criterias":[{"name":"search","value":"'.$hostname.'"}]}';
+$encodedFilter = urlencode($filter);
+$url = "https://centreon.intranet.opt/centreon/monitoring/resources?filter=$encodedFilter";
+
+// Subject and body content
+$subject = $options['hostname']." injoignable";
+if (isset($options['servicedesc'])) {
+    $subject = $options['hostname']. "/".$options['servicedesc']." - ".substr($options['serviceoutput'], 0, 50);
+}
+
+$body = array(
+    "URL Centreon : $url",
+    "Equipement concerné : ".$options['hostname'],
+    "IP de l'équipement : ".$options['hostaddress'],
+    "Statut : ".$options['state'],
+    "File OTRS : ".$options['otrsnotif']
+);
+
+if (isset($options['serviceoutput'])) {
+    $body[] = "Service concerné : ".$options['servicedesc'];
+    $body[] = "Informations : ".$options['serviceoutput'];
+}
+
+// Email headers
+$headers = array(
+    'MIME-Version: 1.0',
+    'Content-type: text/plain; charset=UTF-8'
+);
+
+// Send email
+if (mail($options['contactemail'], $subject, implode("\r\n", $body), implode("\r\n", $headers))) {
+    $cmd = "[".time()."] ACKNOWLEDGE_HOST_PROBLEM;".$options['hostname'].";1;0;1;".$options['contactname'].";Auto acknowledgement after OTRS ticket creation\n";
+    if (isset($options['servicedesc'])) {
+        $cmd = "[".time()."] ACKNOWLEDGE_SVC_PROBLEM;".$options['hostname'].";".$options['servicedesc'].";1;0;1;".$options['contactname'].";Auto acknowledgement after OTRS ticket creation\n";
+    }
+    $cmd = "/usr/bin/printf \"".$cmd."\" >> ".$options['centengine-cmd'];
+    exec($cmd, $returnCode, $message);
+    if ($message) {
+        print "[".date('Y-m-d H:i:s')."] [contact:".$options['contactemail']."]".
+            " [host:".$options['hostname']."]".
+            (isset($options['servicedesc']) ? " [service:".$options['servicedesc']."]" : '').
+            " [state:".$options['state']."]".
+            " [otrsnotif:".$options['otrsnotif']."]".
+            " Error while writing to centengine command file.\n";
+            writeLog($options, "Error while sending ACK command : ".$message.". Command:".$cmd);
+        exit(2);
+    }
+} else {
+    writeLog($options, "Error while sending email");
+    exit(2);    
+}

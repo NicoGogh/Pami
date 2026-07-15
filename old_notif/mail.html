@@ -1,0 +1,86 @@
+<html>
+    <body style="text-align:center">
+        <table cellspacing="0" cellpadding="0" width=600
+            style="border:none;font-size:18px; background-color: #e6e6e6;padding: 10px;">
+            <tr>
+                <td>
+                    <table cellspacing="0" cellpadding="0" width=600
+                            style="border:none;" width="100%">
+                        <tr>
+                            <td width="100%"
+                                style="text-align: center; padding-bottom: 10px; padding-top: 15px;background-color: white;">
+                                <img alt="OPT-NC" width="150"
+                                    src="https://office.opt.nc/sites/corporate/files/styles/container_width_desktop/public/media/image/OPT-HORIZONTAL-SEUL-QUADRI_0.png?itok=-NqTbKcB">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td
+                                style="font-family:titillium, Arial;font-size: 18px; color: #096284; padding-bottom: 15px;  font-weight: bold; text-align: center;background-color: white;">
+                                Notification d'alerte supervision (NOC)
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="font-family:titillium, Arial;font-size: 15px; color: black; font-weight: bold; background-color: {{state-color}}; padding: 10px;
+                                        padding-bottom: 15px; padding-top: 15px; text-align: center;">
+                                {{summary}}</td>
+                        </tr>
+                        <tr>
+                            <td style="font-size: 15px; background-color: white; padding: 15px; padding-top: 25px; padding-bottom: 25px;">
+                                <table width="100%" style="border-width: 1px;border-color: white; color: white;">
+                                    <tr>
+                                        <td style="background-color: #263380; padding: 10px;font-family:titillium, Arial;">Date</td>
+                                        <td style="background-color: #086284; padding: 10px;font-family:titillium, Arial;">{{date}}</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="background-color: #263380; padding: 10px;font-family:titillium, Arial;">Type</td>
+                                        <td style="background-color: #086284; padding: 10px;font-family:titillium, Arial;">{{notification-type}}</td>
+                                    </tr>
+                                    <!-- ack<tr>
+                                        <td style="background-color: #263380; padding: 10px;font-family:titillium, Arial;">Acquitt&eacute; par</td>
+                                        <td style="background-color: #086284; padding: 10px;font-family:titillium, Arial;">{{ack-author}}</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="background-color: #263380; padding: 10px;font-family:titillium, Arial;">Commentaire d'aquittement</td>
+                                        <td style="background-color: #086284; padding: 10px;font-family:titillium, Arial;">{{ack-comment}}</td>
+                                    </tr>ack-->
+                                    <tr>
+                                        <td style="background-color: #263380; padding: 10px;font-family:titillium, Arial;">H&ocirc;te</td>
+                                        <td style="background-color: #086284; padding: 10px;font-family:titillium, Arial;">{{host-name}}</td>
+                                    </tr>
+                                    <!-- service<tr>
+                                        <td style="background-color: #263380; padding: 10px;font-family:titillium, Arial;">Service</td>
+                                        <td style="background-color: #086284; padding: 10px;font-family:titillium, Arial;">{{service}}</td>
+                                    </tr>service-->
+                                    <tr>
+                                        <td style="background-color: #263380; padding: 10px;font-family:titillium, Arial;">Groupe(s)</td>
+                                        <td style="background-color: #086284; padding: 10px;font-family:titillium, Arial;">{{hostgroup}}</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="background-color: #263380; padding: 10px;font-family:titillium, Arial;">Adresse</td>
+                                        <td style="background-color: #086284; padding: 10px;font-family:titillium, Arial;">{{host-address}}</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="background-color: #263380; padding: 10px;font-family:titillium, Arial;">Etat</td>
+                                        <td style="background-color: #086284; padding: 10px;font-family:titillium, Arial;">{{state}}</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="background-color: #263380; padding: 10px;font-family:titillium, Arial;">Info</td>
+                                        <td style="background-color: #086284; padding: 10px;font-family:titillium, Arial;">{{output}}</td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="font-family:titillium, Arial;text-align: center; font-size: 13px; text-align: center; background-color: white; padding-bottom: 25px;
+                                        padding-right: 15px;padding-left: 15px;">
+                                <span style="font-weight: bold">Pour joindre le NOC :</span><br />
+                                <span>P&ocirc;le int&eacute;gration : 1050 / P&ocirc;le supervision INFRA : 1051 / P&ocirc;le supervision SI : 1052</span><br />
+                                <span>ou support-noc@opt.nc</span>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </body>
+</html>
