@@ -4,3 +4,7 @@ mana/secrets/cbs-interfaces-polyconseil-qul-f481e954c178.json
 mana/secrets/cbs-interfaces-polyconseil-dev-73effb5850b7.json
 DSI-SEP-UNIX/gcp/secrets/service_account.json
 gcp/cbs-interfaces-polyconseil-dev/secrets/cbs-interfaces-polyconseil-dev-73effb5850b7.json
+
+# Python bytecode 
+__pycache__/
+*.pyc
